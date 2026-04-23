@@ -1,0 +1,12 @@
+beautifulsoup4
+feedparser
+requests
+python-dateutil
+scikit-learn
+hdbscan
+transformers==4.44.2
+FlagEmbedding
+faiss-cpu
+langchain
+langchain-google-genai
+dotenv

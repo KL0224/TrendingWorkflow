@@ -1,0 +1,147 @@
+[
+  {
+    "cluster_id": 3,
+    "summary": "Apple đã chính thức thông báo John Ternus, Phó Chủ tịch cấp cao phụ trách kỹ thuật phần cứng, sẽ kế nhiệm Tim Cook giữ chức CEO từ ngày 1/9/2026. Gia nhập Apple từ năm 2001, Ternus là nhân vật then chốt đứng sau sự thành công của các dòng sản phẩm iPhone, iPad, Mac và quá trình chuyển đổi sang chip Apple Silicon. Tim Cook đánh giá Ternus là người có tư duy kỹ sư và tâm hồn đổi mới, phù hợp để dẫn dắt tập đoàn tiến vào tương lai. Việc bổ nhiệm này cho thấy chiến lược của Apple trong việc ưu tiên nhân sự nội bộ và tập trung mạnh mẽ hơn vào đổi mới phần cứng, đặc biệt là trí tuệ nhân tạo và thực tế hỗn hợp. Tuy nhiên, tân CEO cũng đối mặt với thách thức lớn trong việc duy trì vị thế của Apple sau kỷ nguyên 15 năm thành công của Tim Cook, người sẽ chuyển sang vai trò Chủ tịch điều hành.",
+    "keywords": [
+      "John Ternus",
+      "Apple",
+      "CEO",
+      "Tim Cook",
+      "kỹ thuật phần cứng",
+      "Apple Silicon",
+      "iPhone",
+      "trí tuệ nhân tạo",
+      "vision pro",
+      "steve jobs"
+    ],
+    "representative_url": "https://vnexpress.net/john-ternus-tu-ky-su-co-khi-den-nguoi-duoc-chon-tai-apple-5064929.html"
+  },
+  {
+    "cluster_id": 7,
+    "summary": "Ông Nguyễn Xuân Phong, Tân CTO của FPT, nhận định Việt Nam đang đứng trước cơ hội lớn trong lĩnh vực trí tuệ nhân tạo (AI) nhờ mật độ tài năng cao và khả năng thích ứng nhanh. Xu hướng công nghệ đang chuyển dịch từ việc ứng dụng AI đơn thuần sang vai trò \"nhạc trưởng AI\" (AI orchestrator), nơi con người điều phối các hệ thống và tác nhân thông minh để tối ưu hóa năng suất lao động. Dù ngành phần mềm có dấu hiệu chững lại tạm thời, AI được kỳ vọng sẽ tạo ra giá trị kinh tế mới thông qua việc rút ngắn thời gian triển khai dự án và giải quyết các bài toán chuyên sâu trong y tế, giáo dục và vật liệu. Song song với sự bùng nổ của AI, các doanh nghiệp Việt Nam cũng đang khẳng định năng lực trong lĩnh vực năng lượng xanh với việc sản xuất thành công hệ thống điện phân hydrogen công suất 1 MW đầu tiên do người Việt làm chủ công nghệ. Đồng thời, thị trường điện máy ghi nhận xu hướng tối ưu hóa linh kiện và công nghệ Inverter để tiết kiệm điện năng, đáp ứng nhu cầu tiêu dùng thiết thực.",
+    "keywords": [
+      "AI",
+      "Nguyễn Xuân Phong",
+      "FPT",
+      "AI orchestrator",
+      "hydrogen",
+      "Inverter",
+      "công nghệ thông tin",
+      "năng lượng tái tạo"
+    ],
+    "representative_url": "https://vnexpress.net/cang-ung-dung-ai-doanh-nghiep-cang-can-nguoi-lam-cong-nghe-5058526.html"
+  },
+  {
+    "cluster_id": 8,
+    "summary": "Agibot G2 đã trở thành robot hình người đầu tiên được tích hợp trực tiếp vào dây chuyền sản xuất máy tính bảng tại nhà máy của Longcheer Technology, đánh dấu bước chuyển mình từ thử nghiệm sang ứng dụng công nghiệp thực tế. Robot này thực hiện các nhiệm vụ đòi hỏi độ chính xác cao tại các trạm kiểm tra tích hợp đa phương tiện (MMIT) với năng suất 310 sản phẩm mỗi giờ và tỷ lệ thành công vượt 99,9%. Agibot hiện đang dẫn đầu thị trường robot hình người toàn cầu với hơn 30% thị phần vào năm 2025 nhờ khả năng vận hành liên tục 24/7 và hệ thống trí tuệ nhân tạo tích hợp. Bên cạnh ứng dụng trong sản xuất, lĩnh vực robot hình người tại Trung Quốc cũng ghi nhận sự tiến bộ nhanh chóng về độ bền và công nghệ pin, thể hiện qua việc hơn 300 robot tham gia giải chạy bán marathon 21 km với khả năng vận động cải thiện rõ rệt so với các năm trước.",
+    "keywords": [
+      "Agibot",
+      "G2",
+      "Longcheer Technology",
+      "robot hình người",
+      "máy tính bảng",
+      "trí thông minh tích hợp",
+      "bán marathon",
+      "Zhiyuan Robotics"
+    ],
+    "representative_url": "https://vnexpress.net/robot-hinh-nguoi-lan-dau-lap-rap-tablet-trong-nha-may-5063536.html"
+  },
+  {
+    "cluster_id": 0,
+    "summary": "Tên lửa New Glenn của công ty Blue Origin đã bị Cục Hàng không Liên bang Mỹ (FAA) đình chỉ bay sau sự cố phóng vệ tinh sai quỹ đạo trong nhiệm vụ NG-3 vào ngày 19/4. Mặc dù tầng thứ nhất của tên lửa đã hạ cánh thành công xuống tàu không người lái Jacklyn, đánh dấu cột mốc lần đầu tiên Blue Origin tái sử dụng tầng đẩy từ nhiệm vụ trước đó, nhưng tầng trên của tên lửa đã gặp trục trặc kỹ thuật. Theo dữ liệu sơ bộ, một động cơ tầng trên không tạo đủ lực đẩy, khiến vệ tinh Bluebird 7 của AST SpaceMobile bị đưa vào quỹ đạo thấp hơn dự kiến và rơi trở lại khí quyển vào ngày 20/4. Sự cố này buộc FAA phải yêu cầu điều tra, gây ảnh hưởng đến tham vọng thực hiện 12 vụ phóng trong năm nay và các kế hoạch đổ bộ Mặt Trăng bằng tàu Blue Moon của tỷ phú Jeff Bezos. Trước khi thực hiện nhiệm vụ, tên lửa đã trải qua đợt thử nghiệm khai hỏa tĩnh kéo dài 19 giây vào ngày 16/4 tại Cape Canaveral để chuẩn bị cho chuyến bay tái sử dụng này.",
+    "keywords": [
+      "Blue Origin",
+      "New Glenn",
+      "vệ tinh",
+      "quỹ đạo",
+      "Jeff Bezos",
+      "AST SpaceMobile",
+      "FAA",
+      "Bluebird 7",
+      "tái sử dụng",
+      "Cape Canaveral"
+    ],
+    "representative_url": "https://vnexpress.net/ten-lua-blue-origin-bi-dinh-chi-bay-sau-khi-phong-ve-tinh-sai-quy-dao-5065122.html"
+  },
+  {
+    "cluster_id": 1,
+    "summary": "Hiện tượng El Nino được dự báo có khả năng phát triển thành siêu El Nino trong năm nay, đe dọa gây ra một cuộc khủng hoảng năng lượng toàn cầu. Việc nhiệt độ đại dương tăng cao không chỉ gây ra các hiện tượng thời tiết cực đoan như lũ lụt và hạn hán ảnh hưởng trực tiếp đến sản lượng thủy điện, mà còn làm giảm hiệu suất của các tấm pin mặt trời, dẫn đến nguy cơ tăng nhu cầu sử dụng nhiên liệu hóa thạch và đẩy giá năng lượng lên cao. Trong khi đó, các đột phá công nghệ đang nỗ lực thích nghi với điều kiện khắc nghiệt, điển hình là việc các nhà khoa học Mỹ phát triển loại chip nhớ có thể hoạt động ổn định ở mức nhiệt lên tới 700 độ C. Ngoài ra, lĩnh vực khám phá không gian cũng ghi nhận bước tiến mới khi NASA công bố lộ trình chi tiết gồm 73 chuyến đổ bộ nhằm thiết lập căn cứ bền vững tại cực Nam Mặt Trăng thông qua ba giai đoạn chiến lược.",
+    "keywords": [
+      "el nino",
+      "siêu el nino",
+      "khủng hoảng năng lượng",
+      "thủy điện",
+      "pin mặt trời",
+      "nasa",
+      "mặt trăng",
+      "chip",
+      "700 độ c"
+    ],
+    "representative_url": "https://vnexpress.net/sieu-el-nino-nam-nay-co-the-gay-ra-khung-hoang-nang-luong-5064829.html"
+  },
+  {
+    "cluster_id": 4,
+    "summary": "TCL vừa chính thức giới thiệu các dòng TV thế hệ mới tại thị trường Việt Nam cho năm 2026, nổi bật với công nghệ RGB trên dòng RM7L và SQD-Mini LED trên dòng C8L. Công nghệ RGB giúp đạt độ thuần khiết màu sắc cao nhờ thay thế đèn nền trắng truyền thống bằng cụm bóng LED ba màu cơ bản, trong khi SQD-Mini LED độc quyền cho phép đẩy độ sáng lên mức kỷ lục từ 5.000 đến 10.000 nit. Bên cạnh đó, TCL cũng ra mắt dòng TV lifestyle A400 thiết kế khung tranh nhằm cạnh tranh trực tiếp với các đối thủ Samsung và LG. Trong một diễn biến khác của thị trường công nghệ, Huawei đã ra mắt smartphone gập Pura X Max với màn hình trong 7,7 inch, tạo ra sự cạnh tranh mới trong phân khúc điện thoại màn hình gập. Đồng thời, Apple ghi nhận mức tăng trưởng kỷ lục 20% tại thị trường Trung Quốc nhờ sức hút của iPhone 17, bất chấp xu hướng sụt giảm chung của thị trường smartphone tại khu vực này.",
+    "keywords": [
+      "TCL",
+      "RGB",
+      "SQD-Mini LED",
+      "RM7L",
+      "C8L",
+      "Huawei Pura X Max",
+      "iPhone 17",
+      "Mini LED",
+      "QD-Mini LED"
+    ],
+    "representative_url": "https://vnexpress.net/tcl-mang-tv-cong-nghe-rgb-va-sqd-mini-led-ve-viet-nam-5064526.html"
+  },
+  {
+    "cluster_id": 2,
+    "summary": "Google đã chính thức tích hợp trí tuệ nhân tạo (AI) trực tiếp vào thanh địa chỉ của trình duyệt Chrome, biến công cụ này thành một trợ lý thông minh có khả năng phân tích và phản hồi truy vấn theo thời gian thực. Thay vì chỉ hiển thị các liên kết truyền thống, hệ thống sử dụng xử lý ngữ nghĩa để hiểu ý định người dùng, duy trì ngữ cảnh hội thoại và tổng hợp thông tin ngay trên giao diện, giúp giảm nhu cầu truy cập vào từng trang web riêng lẻ. Tại Việt Nam và một số thị trường châu Á - Thái Bình Dương, chatbot Gemini hiện đã xuất hiện dưới dạng một bảng điều khiển tích hợp sẵn trên trình duyệt cho cả máy tính và iOS. Bên cạnh đó, Google cũng mở rộng quyền truy cập miễn phí tính năng Notebooks trong Gemini, tạo không gian làm việc có tổ chức để quản lý dự án và tài liệu. Tuy nhiên, xu hướng này cũng đặt ra những lo ngại về tính chính xác của thông tin, sự phụ thuộc vào lớp trung gian xử lý dữ liệu và các rủi ro bảo mật liên quan đến việc lộ khóa truy cập API.",
+    "keywords": [
+      "google",
+      "ai",
+      "chrome",
+      "trí tuệ nhân tạo",
+      "thanh địa chỉ",
+      "gemini",
+      "xử lý ngữ nghĩa",
+      "notebooks",
+      "công cụ tìm kiếm"
+    ],
+    "representative_url": "https://tuoitre.vn/google-tich-hop-ai-vao-chrome-tim-kiem-khong-can-mo-trang-20260418162644167.htm"
+  },
+  {
+    "cluster_id": 6,
+    "summary": "Tại phiên thảo luận hội trường, các đại biểu Quốc hội cảnh báo Việt Nam có thể bỏ lỡ cơ hội phát triển nếu chậm nhịp trong đầu tư công nghệ và hạ tầng số. Rủi ro lớn nhất hiện nay nằm ở vòng đời công nghệ ngắn trong khi quy trình đầu tư còn kéo dài, cùng với đó là khoảng trống thể chế đối với các tài sản vô hình như dữ liệu và phần mềm lõi. Các chuyên gia đề xuất cần đổi mới cơ chế đặt hàng, khoán chi và thử nghiệm có kiểm soát để thúc đẩy đổi mới sáng tạo. Bên cạnh đó, hệ sinh thái khởi nghiệp đang gặp điểm nghẽn lớn về nguồn vốn và sự thiếu nhất quán trong chính sách đầu tư mạo hiểm. Ngoài việc ưu tiên an ninh mạng và chủ quyền dữ liệu, quá trình chuyển đổi số cũng cần lưu ý đến khả năng tiếp cận và ý thức bảo mật của người dân khi sử dụng chữ ký số. Đồng thời, việc phát triển các trung tâm dữ liệu và trí tuệ nhân tạo phải gắn liền với an ninh năng lượng và tiêu chuẩn xanh để đảm bảo tăng trưởng bền vững.",
+    "keywords": [
+      "hạ tầng số",
+      "đổi mới sáng tạo",
+      "chuyển đổi số",
+      "an ninh mạng",
+      "khởi nghiệp",
+      "đầu tư công",
+      "chữ ký số",
+      "khoa học công nghệ",
+      "dữ liệu"
+    ],
+    "representative_url": "https://vnexpress.net/cham-mot-nhip-cong-nghe-viet-nam-co-the-lo-co-hoi-tang-truong-5064726.html"
+  },
+  {
+    "cluster_id": 5,
+    "summary": "Từ ngày 15/4/2026, Thông tư 08 của Bộ Khoa học và Công nghệ chính thức có hiệu lực, yêu cầu người dùng di động phải thực hiện xác thực thông tin thuê bao chính chủ và sinh trắc học khuôn mặt. Người dân có thời hạn 2 tháng (đến ngày 15/6/2026) để hoàn tất việc cập nhật thông tin qua ứng dụng của nhà mạng (My Viettel, My VNPT, My MobiFone), ứng dụng VNeID hoặc trực tiếp tại các điểm giao dịch và chuỗi bán lẻ ủy quyền. Quy định mới yêu cầu thông tin thuê bao phải trùng khớp với Cơ sở dữ liệu quốc gia về dân cư, bao gồm số định danh, họ tên, ngày sinh và ảnh khuôn mặt. Đặc biệt, từ ngày 15/6, khi thay đổi thiết bị gắn SIM, người dùng phải xác thực lại khuôn mặt trong vòng 2 giờ để tránh bị khóa chiều đi. Các nhà mạng khuyến cáo người dân cảnh giác với các chiêu trò lừa đảo yêu cầu cung cấp mã OTP hoặc chuyển tiền để xác thực, đồng thời khẳng định quy trình này hoàn toàn miễn phí. Việc tích hợp xác thực qua VNeID được xem là bước ngoặt quan trọng nhằm xóa bỏ tình trạng SIM rác và tăng cường an toàn cho các giao dịch số.",
+    "keywords": [
+      "xác thực thông tin thuê bao di động",
+      "thông tư 08",
+      "sim rác",
+      "vneid",
+      "sinh trắc học",
+      "cccd",
+      "bộ kh-cn",
+      "my vnpt",
+      "my viettel",
+      "my mobifone"
+    ],
+    "representative_url": "https://tuoitre.vn/xac-thuc-thue-bao-di-dong-co-2-thang-de-lam-coi-chung-bay-lua-dao-20260415225325347.htm"
+  }
+]
